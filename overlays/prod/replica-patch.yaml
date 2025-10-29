@@ -4,3 +4,8 @@ metadata:
   name: webapp
 spec:
   replicas: 3  # Production needs high availability
+
+
+  Step 4.2: Crear ArgoCD Application para el Entorno Dev
+Crea un manifiesto de ArgoCD Application que observe tu repositorio Git:
+
